@@ -1,0 +1,62 @@
+# ===========================
+# STM32CubeIDE .gitignore
+# ===========================
+
+# --- Build output folders ---
+Debug/
+Release/
+build/
+*/Debug/
+*/Release/
+
+# --- Compiled / build artifacts ---
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.lst
+*.srec
+*.axf
+*.a
+*.obj
+
+# --- Eclipse / CubeIDE workspace & metadata ---
+.metadata/
+.settings/
+RemoteSystemsTempFiles/
+*.launch.bak
+.cache/
+.clangd
+
+# --- Indexer / temp files ---
+*.tmp
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# --- CubeMX backups & generated logs ---
+*.ioc.bak
+MXTmpFiles/
+.mxproject.bak
+
+# --- Debugger / OpenOCD / ST-Link logs ---
+*.log
+*.jdebug.user
+
+# ===========================
+# KEEP these (do NOT ignore):
+#   .project
+#   .cproject
+#   .mxproject
+#   *.ioc
+#   *.ld (linker scripts)
+#   *.launch (debug configs, optional)
+#   Core/, Drivers/, Middlewares/
+# ===========================
