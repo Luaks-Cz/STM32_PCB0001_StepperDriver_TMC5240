@@ -1,0 +1,4447 @@
+{
+  "disclaimer": "Do not modify this file as it is used by STM32CubeMX2 to determine what and how to update your project with new configuration",
+  "version": "1.0.0",
+  "timestamp": "2026-12-18T01:22:51.143Z",
+  "files": [
+    {
+      "fileGroup": "project_file",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "43ff13146fcdb506b60bded70b79607ecb498b63cc145e4a40a83895d1e05ac4"
+      },
+      "file": "CMakeLists.txt"
+    },
+    {
+      "fileGroup": "generated",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "72ace967415d40754480e2cf5c4591da64f5981e4a3c2f325775f4d999fb2205"
+      },
+      "file": "CMakePresets.json"
+    },
+    {
+      "fileGroup": "user_code",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "5cb6ac766dc2a71be2e094b6e92b77158d382db62b03f852ba2ce751630b6cb9"
+      },
+      "file": "main.c"
+    },
+    {
+      "fileGroup": "user_code",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "36b0951f773375f65a05aae8a8e24187e8ccae7ce6a053539612f1c012f2dcc9"
+      },
+      "file": "main.h"
+    },
+    {
+      "fileGroup": "generated",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "04d4c3154174cc478aeb6d0f753582efc5a250c69e3c5ac58ee9608dc5799f10"
+      },
+      "file": "cmake/components.cmake"
+    },
+    {
+      "fileGroup": "generated",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "ed2b37db6d31f51d81b9abaca1dc187c1a3a040eb4d51acc1388e9d485a856a7"
+      },
+      "file": "cmake/files.cmake"
+    },
+    {
+      "fileGroup": "generated",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "8d97ce7b25008aa16d351e675976caedc8743cf95569049777599e73a71c3698"
+      },
+      "file": "cmake/flags.cmake"
+    },
+    {
+      "fileGroup": "generated",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "4dd88fc36774ef644dd867b2363cd1f8e52e8e0320c67c1deef0c3bb0bd2eb24"
+      },
+      "file": "cmake/GCC.14.3.1.cmake"
+    },
+    {
+      "fileGroup": "generated",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "92245fa8c08fa71727e2ccf7e6649da25bc3121740febce954e9500603d8bc43"
+      },
+      "file": "cmake/target.cmake"
+    },
+    {
+      "fileGroup": "project_file",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "19ea202787dce8b8fa5e5c280f54fd239251bb939067b9175f1c80ea3d180eb5"
+      },
+      "file": "stm32c5xx_dfp/CMakeLists.txt"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "aa2bceca1dbea609a0a961ddb58364d2cbf82095dea36182a8dec35fdf7a8d2e"
+      },
+      "file": "stm32c5xx_dfp/LICENSE.md"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "e2e8b2e92e7ede561ed6cc1ad0271729b6f4921f252fbf21176d612b1ce8b00b"
+      },
+      "file": "stm32c5xx_dfp/README.md"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "8557f4a4d8765c3f62b43d07c5f9c684e73116e4ac3dee9255dfa3585c6b5a7e"
+      },
+      "file": "stm32c5xx_dfp/RTE_Components.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "9b0b987f61269ebca2ad08e19b15847ac4b75a7fabc145b79984d9db0fa8f806"
+      },
+      "file": "stm32c5xx_dfp/SW_Security_Level.md"
+    },
+    {
+      "fileGroup": "project_file",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "34ecd9e4f88051f0b0c7000c209c0d07004cd4ea9162224b07d470d59e66abc3"
+      },
+      "file": "stm32c5xx_drivers/CMakeLists.txt"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "d858be7740d1339f2bcf8ffd103e3df0374fc24d7e8055a367264a1e6b595a19"
+      },
+      "file": "stm32c5xx_drivers/LICENSE.md"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "4602de953cb5df227aed98c08e8ea7f2a6b89d32daee3d19d7a56346a44e2c71"
+      },
+      "file": "stm32c5xx_drivers/README.md"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "898660e083155e7881c81bf9c87ac8b28c1d3c5d45faff2c88fa67a2150bf445"
+      },
+      "file": "stm32c5xx_drivers/Release_Notes.md"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "b4ac0644dde592cb7256e871d6bbb73b86ceaf9b9ca45a623db6abb083135bb6"
+      },
+      "file": "stm32c5xx_drivers/SW_Security_Level.md"
+    },
+    {
+      "fileGroup": "project_file",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "77754d010ab64d47698187af1d3340b698c165260346a6d8f340e086e8df7eda"
+      },
+      "file": "arch/cmsis/CMakeLists.txt"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "7d3006ce10fb37b4062e30895e67aa91ed9ed8c0a41f6f99bcba3016aca39324"
+      },
+      "file": "arch/cmsis/LICENSE.md"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "ddba570eb0865a9f0912dc890599a694a7961ed13c663fc82a36839276852808"
+      },
+      "file": "arch/cmsis/SW_Security_Level.md"
+    },
+    {
+      "fileGroup": "project_file",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "4339511c653fa6f96a6f491a1ac5805387852315dfc39b47340be50660bdc60f"
+      },
+      "file": "generated/hal/CMakeLists.txt"
+    },
+    {
+      "fileGroup": "generated",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "920956649273e6a9a97c6e5ddbb126895a6564fe46ed73f021549f70324ec6ed"
+      },
+      "file": "generated/hal/mx_cortex_debug.c"
+    },
+    {
+      "fileGroup": "generated",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "aac9e566c72b118895b1b1d753fbdbe4a49b927807ca07b30c24952c2ade1ba1"
+      },
+      "file": "generated/hal/mx_cortex_debug.h"
+    },
+    {
+      "fileGroup": "generated",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "0c07caf6db5dc6a3f804e3c0cf1e491cc3045440e5a8eb7eb9d5b9d2ae67b8ab"
+      },
+      "file": "generated/hal/mx_cortex_mpu.c"
+    },
+    {
+      "fileGroup": "generated",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "65d162d868eea137adfae7e63527378e3f900c72b2f654b6510eb9396dea6807"
+      },
+      "file": "generated/hal/mx_cortex_mpu.h"
+    },
+    {
+      "fileGroup": "generated",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "e61fc95fa6e5f34f1cd107affbb9b2b5a1c51807dbc9fa05e9c2d77017ae8dd0"
+      },
+      "file": "generated/hal/mx_cortex_nvic.c"
+    },
+    {
+      "fileGroup": "generated",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "a3996ff55da85400c43af0456f059f667411944890fbeafd3f3be6e46fdf4177"
+      },
+      "file": "generated/hal/mx_cortex_nvic.h"
+    },
+    {
+      "fileGroup": "generated",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "2b1985fcb767187ef1ef4646c1ceb1841db19ab6d54841c910e6244653bc1d04"
+      },
+      "file": "generated/hal/mx_def.h"
+    },
+    {
+      "fileGroup": "generated",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "71edc614578d83562b44a8041d44407a9ddf84df1f15b772002df9302aafcfd7"
+      },
+      "file": "generated/hal/mx_gpio_default.c"
+    },
+    {
+      "fileGroup": "generated",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "7c6ab3223346ea6fae0b4fc122ffe0cc4ff2d046b1b3f4f7fb7b7bd194873083"
+      },
+      "file": "generated/hal/mx_gpio_default.h"
+    },
+    {
+      "fileGroup": "generated",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "8e978a2a2a1d8fdd489aa6d8f2d31dd698b42324a50211db454c1b849ea4bdcc"
+      },
+      "file": "generated/hal/mx_hal_def.h"
+    },
+    {
+      "fileGroup": "generated",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "fa33c80eec1f4f5c7d9838536b2c08ab5e7efa271546853178106e84128c6922"
+      },
+      "file": "generated/hal/mx_icache.c"
+    },
+    {
+      "fileGroup": "generated",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "7f48d50e1012f5314960435efd87b0512dab6373c65ba2936a4fe99b8303f029"
+      },
+      "file": "generated/hal/mx_icache.h"
+    },
+    {
+      "fileGroup": "generated",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "def1bf6148819ff7817382468c9aaa4c63167af34005800f229e18e43b78bb1f"
+      },
+      "file": "generated/hal/mx_rcc.c"
+    },
+    {
+      "fileGroup": "generated",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "d443f111ac7779466c63f1529cd2d865e888de058444bb17a453ff83b4b663d1"
+      },
+      "file": "generated/hal/mx_rcc.h"
+    },
+    {
+      "fileGroup": "generated",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "c16d1d625a67401bbb77f0fcad77cae560c05a104073909f3b30af6c98f727aa"
+      },
+      "file": "generated/hal/mx_stm32c5xx_hal_drivers_license.md"
+    },
+    {
+      "fileGroup": "generated",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "6341fb3871979e30937b7df62374782cb730bb1d34a617e91f685ac76452ddfa"
+      },
+      "file": "generated/hal/mx_system.c"
+    },
+    {
+      "fileGroup": "generated",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "f43ae2066645f0e4b27feea7b7a59cd416cf85887e7b66fb52b619801f2bcd70"
+      },
+      "file": "generated/hal/mx_system.h"
+    },
+    {
+      "fileGroup": "generated",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "e3941a0fd9ef9e07152341ef1699a2f9e0297b3f9f7f52dc01be643b655a35c1"
+      },
+      "file": "generated/hal/stm32c5xx_hal_conf.h"
+    },
+    {
+      "fileGroup": "generated",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "561360c0cdceaff6574b2e8d7d63e977c0811b1c5cdb2e57f578c0444bd91c2d"
+      },
+      "file": "generated/hal/STM32_HAL_Driver_codegen.cmake"
+    },
+    {
+      "fileGroup": "generated",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "f272db2aeaaf0ae266ff9259891f184c1c884e720c2155c3b2572e7a70b67a97"
+      },
+      "file": "generated/hal/STM32_HAL_Driver_codegen.gpdsc"
+    },
+    {
+      "fileGroup": "project_file",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "98fa5a267933e124c4a494f79e4a7cecedb00010510852ca35b037d42a5d8432"
+      },
+      "file": "generated/utilities/CMakeLists.txt"
+    },
+    {
+      "fileGroup": "generated",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "4c55823755465daec4e30d95b3d02d2c3141b5cb262ca89583f4029d0e2db636"
+      },
+      "file": "generated/utilities/mx_syscalls_license.md"
+    },
+    {
+      "fileGroup": "generated",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "14d0a664fb7120086aa988f3697e8af0e2128f191410e690154ce39e1088dd29"
+      },
+      "file": "generated/utilities/STMicroelectronics.syscalls.cmake"
+    },
+    {
+      "fileGroup": "generated",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "74785b5265d56d00848851520e57772ee600b469c68e9042ea45036591f281f0"
+      },
+      "file": "generated/utilities/STMicroelectronics.syscalls.gpdsc"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "7719b2216b83eda125012ca65c44957996aaea99276f6de81bc4d2ed7cf20c5d"
+      },
+      "file": "stm32c5xx_dfp/Include/stm32c531xx.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "c006cf1fdc3ca34fa04dc66a0690cef050e579945d1cd419e1c83bd4c3115719"
+      },
+      "file": "stm32c5xx_dfp/Include/stm32c532xx.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "589bc86db7d5f7cfaf2526f3d45fcf3f74fcc2b334f463d45230ac0e8c7878be"
+      },
+      "file": "stm32c5xx_dfp/Include/stm32c542xx.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "cef1ab5e8439f8fb89b250a5dc143004c8472295658515f0425efedbecc7dc22"
+      },
+      "file": "stm32c5xx_dfp/Include/stm32c551xx.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "c0db8c568e5aa9ca1d13c2cf9518e85cea2fd01a18158f59f3696b7573c4523f"
+      },
+      "file": "stm32c5xx_dfp/Include/stm32c552xx.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "3503660980cdb782ffdebf7b230185b0b245b4918853ff2e2f3d793e70aeb89f"
+      },
+      "file": "stm32c5xx_dfp/Include/stm32c562xx.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "9c36baa1aeaff775e7d4bd608c1f9adf5c836c915501d7389609ea766d25a5b7"
+      },
+      "file": "stm32c5xx_dfp/Include/stm32c591xx.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "3a7a3da57de3e6c870e9620eb417347f4b7a4b8060718c00cfecd227c3d9f997"
+      },
+      "file": "stm32c5xx_dfp/Include/stm32c593xx.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "83ed0101d1ebf89a7f2543c46a149e54ce847211efb2de133943799ad0829baa"
+      },
+      "file": "stm32c5xx_dfp/Include/stm32c5a3xx.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "c9e7c3a79666a2845ebb918862cdeee010b099d7d3420988b37e44dd8a0a0ee8"
+      },
+      "file": "stm32c5xx_dfp/Include/stm32c5j1xx.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "0505ae8034d82e6c26e66c63dd8ecf8e387f3845da2954567960db9225650fb2"
+      },
+      "file": "stm32c5xx_dfp/Include/stm32c5k1xx.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "d755b1516ce147d00f286edeb67afb39e115d84875773e215528b9ae0b3fea64"
+      },
+      "file": "stm32c5xx_dfp/Include/stm32c5p1xx.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "a9f44332d78e82d8adf98d1c2546ad3a0a551985a83ea9b02d53f63f01c05bf0"
+      },
+      "file": "stm32c5xx_dfp/Include/stm32c5q1xx.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "8b5501355d0cf4166f9461a279c99cb61d2b27e93328917e069ef6ca7556cb59"
+      },
+      "file": "stm32c5xx_dfp/Include/stm32c5xx.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "5e8ddecb5e3350c4401a3430844d7a9beef4ba12e7819d2277dd080871bc35a5"
+      },
+      "file": "stm32c5xx_dfp/Include/system_stm32c5xx.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "295b3c3735202e34bfa1af00f2ff65ae05e012866e81c90100f1af2f9b120ba7"
+      },
+      "file": "stm32c5xx_dfp/Source/startup_stm32c531xx.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "6b8316d69b6f1a01e31700192918beb2b4c8d51adffaae6a0c787274b891a5ee"
+      },
+      "file": "stm32c5xx_dfp/Source/startup_stm32c532xx.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "cc3f71f21df0e7711798c5a18814dc8a021b41e91af00bfd1b2159fe22256907"
+      },
+      "file": "stm32c5xx_dfp/Source/startup_stm32c542xx.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "fced33fb8a7db5c05406aa4a045188dd2d81aa9f004d51b510aedf1455bc74d6"
+      },
+      "file": "stm32c5xx_dfp/Source/startup_stm32c551xx.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "5c4ee77a6f18f5d086d272504e805cc8e36e09b7bb94281dc0f42356203b8dd8"
+      },
+      "file": "stm32c5xx_dfp/Source/startup_stm32c552xx.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "414ef67348a05f8121894fcd756f10f1175358e1d47e0b7fc9eab8674114c77c"
+      },
+      "file": "stm32c5xx_dfp/Source/startup_stm32c562xx.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "678eebb660460f874b9063ac565e460519fa3deb6529196c1402f37fc56ac301"
+      },
+      "file": "stm32c5xx_dfp/Source/startup_stm32c591xx.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "fe87453a478f6b2a5e15a9ba63902cb803ae57ec11b6ee099c358c0461ac1fc2"
+      },
+      "file": "stm32c5xx_dfp/Source/startup_stm32c593xx.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "2f190db5ebcef9eadc919fa6b9ac33d3f3650bf0321b6950b9d8af04fc84167e"
+      },
+      "file": "stm32c5xx_dfp/Source/startup_stm32c5a3xx.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "2b821604eac7f33c540c02f77f45f7f16996cce88acdf82d169471c71506257e"
+      },
+      "file": "stm32c5xx_dfp/Source/startup_stm32c5j1xx.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "a3eba4d3e4a1c870eeceb5eaafc7eaa68e8e776abb6691f363f3cd45fcd24b5c"
+      },
+      "file": "stm32c5xx_dfp/Source/startup_stm32c5k1xx.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "ddeb3595abb1ed0ada453ee86445fbc6b87efb9ec92108d4713cbffa2aca9360"
+      },
+      "file": "stm32c5xx_dfp/Source/startup_stm32c5p1xx.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "b4fba120db1bc20cc7e2db0e0cca474c42d1ed6049285aa7a7c62fb55e2c9fe7"
+      },
+      "file": "stm32c5xx_dfp/Source/startup_stm32c5q1xx.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "8f41b3e6056463be9027dd510745f6aa3a94202795d5b65cfbbab5a7ed3d1025"
+      },
+      "file": "stm32c5xx_drivers/doc/STMicroelectronics.stm32c5xx_hal_drivers_dependencies.md"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "26e63dc94dc4ee18d4bc1b0d6f59bb97e693de2cc51588130242eee8970ba900"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_dlyb_core.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "85a995520a17184f99a1874c34942b3b2944af16d0b3fe5feebc63d29ceaa645"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_dlyb_core.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "2abd8ce6f406c5839a065e6b91943e986725796f87bd078af0af44a2049607d4"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "4ccd9ad072f0f6b8cf0a535585c206d91375a6d34881b648608ec1f333867eeb"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "6a47eeccd751b3fee9c90a3e28b20b4ca17a447178d5bebbbb6b571727fa6bb7"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_adc.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "7f0ff05fc1f664a37f213ccdbbaeedf94f6b89c895ee2fc344aa7875362a2154"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_adc.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "6707aeecc8d716b612aa8d9b5daec2727ab1e81674b5eeda86cca1be0506470c"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_aes.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "1669c688055910d9fb274805faf65ffb386749b8fd50018c16f295aefcaee0da"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_aes.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "5b2b523524968a1377237dc42870385687b41fe5fb0d4be8c82e65e839b64141"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_ccb.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "988ef7aedfe458607331df768d7afa109c47caa06f0e1525e4827a0f127e5e44"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_ccb.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "02a706178701d2892145ea66c025a58ab4f157cfcd02e3d662416ef2c3e1cd3c"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_comp.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "250178ddd95c98b972b60bf30d93fb909571026da960d44173b772d69616fa65"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_comp.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "1ce753b44faa279d09da54f238b5d8d0e3277c1ab5e661b298df36e39d0bda2a"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_cordic.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "81f9172b9d655db14d96c726482d12f035206d18da507b04aac8f3eb524792ad"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_cordic.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "cea107db42e43d9585f79b6d1ab337b019d904e8804c880bba3701ea771b65d7"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_cortex.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "d2a2fd4dac628f4843dad872a1d12ff0d4aa5be4569d569525935285cc64cc66"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_cortex.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "b30fc3620af331de0d1323239a79ff4ebb45af6b5d09e229c0011451e42be4c2"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_crc.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "d170eec3f9ad05f33632119d968b1bd2a7ce885d343b0812619a6d9604079ed4"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_crc.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "6d24b9f7df93c120359f5c039053d823a04022c9c0fa38e3a0107a41163e37b7"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_crs.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "411c4870fd1fff4c000b62c89a4a7c560c25baf66915bacd155f8b1653fcef2a"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_crs.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "17d6f70cfa55df793565dd7128f75c3fe6e9f96c4509dffeabdca9a3e9b20ea9"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_dac.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "47323ce6101ef84a58bc3509ca9f32647c1eaca47e6be266245aed140f992d3e"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_dac.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "df1c4c6cee471fbd9f604dacec579fccec7437b873a0cbf6992ec6f0c706ba0d"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_dbgmcu.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "bc9ed20303c5c15305d1a1fcbbeae3d9a2822fb7675be0fe72991350f5927464"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_dbgmcu.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "a87a278e15daf04ea8aaff5387b4af86ca31372cece6e9eb7583cadd53c05348"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_def.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "d733200a91f41dc05e6eb7477f6cc97218297008a0727c4ba02009b01ce407aa"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_dma.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "52a1a57fef3be1337861a17ee05b58fdb54596f8225e9f55d4c7ab3a4f4c0d13"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_dma.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "382166a21ac2033d198a0c7f38da06984cb2dee8fdf1b7e168acd3d48afd119c"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_eth.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "023eed8ad6cba6b4a89a6167a69063674538ca1399cb53f431e142a4b50624af"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_eth.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "0f8f45695293d91944a3b726cd64ed20b9de456b360ceb48a2ae0b7a17d7732e"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_exti.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "3122f059713f08558d8e85d615045fb5338b4869bfe53e32bc0172e154f7c6fb"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_exti.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "5e7ee4723fe05857e7357042392ee42408e195fa12133f4cbe853f6b99a16319"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_fdcan.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "85b4e489dc7e76ba36b9cb2fd4b832f1e3b8e71f96e1f8bcb880ee4e89d89e1d"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_fdcan.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "dc14a9b4b4accbe72f0f825cd06ab16af846aa7b18ccc4b9704db1d53d18854d"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_flash.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "99a644cc1be28664a5c1f740d7908e29d06d540b1fd985ae9ccce3379d422f7f"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_flash.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "3ab106b5d6c435a1b40cf3f0d0bb09dbefc820828a1f29dba1d29136a6baf031"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_flash_itf.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "944beec33308425aeb46e4998e544afeadb4ae0e590798fc1bcfd6543c0384ac"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_flash_itf.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "3cf4bda1afb86547321e90bf6e762c813050994076a03a2630b27740c8bafb11"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_gpio.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "f480df583f4d845321b1a1d04f20e8eb426234c32775e1c974d62e0535c6a1a3"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_gpio.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "cc218ccfbf89e6b5f7613ce4dea22f017fc36a1cd0ccff35b4aa880e305334c5"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_hash.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "acebaa29733f974d90cafd2a314cea2542255ef2aea96480b0f6fb6946b4525a"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_hash.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "b909e1f2b95f73ed975cef0bb97f46d4727345593688e4aa883d03de55db37c5"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_hcd.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "066109b4fa883fcdc11be87d6bd3ea41252e6afc11c26e91f53fcd511b9b8548"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_hcd.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "fb7dc799fc0747c757e5aa59780272879a8af77c9fab581467a2c6dd47997256"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_i2c.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "04d5e1d148d389209c9de357b51db88809238ceabef4a61e77de250599366b42"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_i2c.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "7062a41009f1f0e32826b172d43af24d7fdf2147cf877be3355058d5bd82e615"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_i2s.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "99ce0d22051ec835d9e61de0247672cdbd8c6a09919e240167c9995bc3866ff8"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_i2s.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "394896c754578a8a417135ea9eba66d0a8acb76f0ab95b7bd7de978f7fa5446a"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_i3c.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "c48ccccb7a19f364f36678495f0b6608abcaea61b5a367ea7b8782f28d7df308"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_i3c.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "d5c84a3002a3953a80524bba5ae67e7cbd4e5a2a68c400d14f6b3bd2656fcbe4"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_icache.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "01f32987cd158ef0958bf3d20ca128d49672535970a676ecab0f876fe337eeca"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_icache.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "07f1a7f82193c8156123b1f7a3c1ba1d1ee9ad816f32cd6b13f0890d8e11c02d"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_iwdg.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "a6bfe4462d18c13c2fcc662e06322d564b2c6580e16878f02ac01a3099d8cf71"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_iwdg.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "41261a996f8019e8cb6438f88df2496db84f08e23a1f600e5f6b235dbe87a113"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_lptim.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "55353be7087313452087400bcb7ccb1bed3bceb61267f16668d6298b8bae5d81"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_lptim.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "32ab73aee7380d6c99b7d8bbd2a24d0c73508ca147c2b33ca075bbd6b2a43d36"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_opamp.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "c72d3df348d4938085afb60dcefc3ee91ebb8cfb216d63e7a50e0bdb91e2ac70"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_opamp.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "532a268d40aa76ebbb343bf20daa26384721943353b76c2b14075a6d883b9a47"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_pcd.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "8e1a045facd557ad0bd042057aa35cdfb9be3ccb4503a022ad0b4ef6f3b178cc"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_pcd.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "fb55d16a5b98af06a0a0b65ff6d7f42298760187b6a5f25ced2b26cf1b644962"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_pka.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "17b0679254af42faa0f3a42e1903380ff6a2ce5d277b878b28d4dd711c53ea86"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_pka.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "44431dbcda304e3e575093d00bcc2f5dd6f2f28c3ba31051a96bbabaab38c355"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_play.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "9fac4faac5d32f27762e944a5bcbf0d975ecc528275c7e71977810fdb55ab4b0"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_play.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "d882a0b984142f60aa0586b62c75bc3a2035bd0763c77ef0c143acf5a84911b5"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_pwr.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "c72f10521f726e26b9086a6d3e142f739267225a2d4524dd74dea7dc1491eeb0"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_pwr.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "ee176a6b4000d204af6201950a362e9ef2ab40207efa0db334f4a91297e3e695"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_q.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "a6a3f61f8e9167b63c130d5fc364da018854609d0d070dc6793d264f8dd0b869"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_q.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "3ae089ae8516e1ffcda4d561cf6bcc7ba0e49cf233976da07d7f2db2f480197c"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_ramcfg.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "9be3c91cec1031cc1d6f3d15e0a0c111a8b0b993e6adc7e1d2573eece484cd81"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_ramcfg.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "97d84abf36069258683ea6828a3eff992965cbfb70d28956a1a8c27219b5ab5a"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_rcc.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "276e72b0af15b5e2d56c5b8dcaf5e367b3bae329b315d802d16e6fa2b1324f7b"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_rcc.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "099605396a36371b6d23c72aa4ce82f7bc51b204cd43ecfb9dd02a2223b34299"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_rng.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "f39da810b4ec03c5d48ff6817558b8d73a2fc7e7c9273c7b6e2cc383fc7b892b"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_rng.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "cb465037479609ac68d3b73bf7eaa55ba3fe87d6d6e031e904b91f514c7eaad4"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_rtc.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "f6f7079893d4713343a682eafef25af600ca109bb18f269b9c483ad1b7334315"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_rtc.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "c622aff2cbbcc4c01c62f94acbe1b5eb96f4b1d1afe31d9c8007cfbdcaf6f6d4"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_sbs.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "def377318b2577554c548bb7668d838e53dea0cc3666f31cc4fb4893141c253f"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_sbs.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "e3e156e6cb13be011ccae5e843d2ae6b4fcd4cf50359a13230d5b35502aa4d9d"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_smartcard.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "aa690ded23fd1821a2f5ca089bf5b356a48b20b88a370d0c888985dcf31cada2"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_smartcard.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "d9a17e58ec0e6c064f168b197f2dac5ddb498afd279ecfb15eb4fa801c08927c"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_smbus.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "f1f8317c23f2c90c65433f14d72d75e552317f71ab674f8c08fd24f945dc1168"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_smbus.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "cb10059ab3f0d46acb49cb85f4e06fbadd08c3d97fd1d640ef99bb6b6fffd51c"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_spi.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "6ecdf94830d256a63cc45f6a9734fd741a842a7b9c6caf1329fd7f2fd59112c1"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_spi.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "c2ad31d39ed9180d4bcd96fbaa340a1606af165a1c2723300836598c751015e3"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_tamp.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "c812058a243fd930bf8d7dbe57e17cde2d3866bbb0be0ec9d0caa301242b5a96"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_tamp.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "b6977c7d5538b908b8054c485cc2955461696c671f68cde6958c59608f045fb3"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_tim.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "a59d4f5c2639d92c2f2c92f743e103f75e3466dd6b3da56d93079a0061b6a131"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_tim.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "d134c52c2129db9244f5f11697c1c3ffaee36d636298e015990baa77a204618d"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_uart.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "ce28b6fb96b8a155c80a9fddc8f0db85eb70a4cb2d6b9cf63dc69ae8fdfdb4c0"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_uart.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "7db59d86679e6ed1f355fad1783db02c547cd0d6efd670184b3985b20c5cd420"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_usart.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "df08e95338b961bf16aa3a00257779885debc7d70b41266cb90f5a6d874d8a6a"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_usart.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "8b4364c49c94b9ee8b39013fc2f07db2b5616c72ffb73c3f3a9ab6f61679fdd2"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_wwdg.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "4b793295661a3b563352a4a5ecd563a05d7f2232ad1e82fcc870686862910bf3"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_wwdg.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "89eee15e951a6ab85915370eb7e9eee05eede48759f3c68d527e0591a5d7322c"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_xspi.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "a4c4fb24c73588b0defbb8ec66a99ce21831d1ed557f3518de9544818a13409c"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_hal_xspi.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "c0c84dc3f2387f32433ba1b345f5054f553177ae5ab3bcc74abc4f6df880f255"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_usb_core_def.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "79a0189bb1472c2036bcd080fda2091d09f9a8ac19d2e63c1b7e809c71c2057d"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_usb_drd_core.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "863f87cd4be973aea1a263fcc7909358b1ab3a01dd24f99878e903d61d2024b6"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32c5xx_usb_drd_core.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "b34241b7e47833976965f4c48bffc62e4524e591b0f49f9b7eeba4c7d8bf8c43"
+      },
+      "file": "stm32c5xx_drivers/hal/stm32_hal.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "cd133fadaf1d42132a0655142fd749665702277a2c5219c956968fbbeb402485"
+      },
+      "file": "stm32c5xx_drivers/ll/stm32c5xx_ll_adc.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "afb90b904d3bf93080954befe38666a2dbdc5c1778832bd8979196efead9d462"
+      },
+      "file": "stm32c5xx_drivers/ll/stm32c5xx_ll_bus.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "80bc70d34586faf38ba07723c31377a65f45b24c9ff61b29efeb41fed69d2f70"
+      },
+      "file": "stm32c5xx_drivers/ll/stm32c5xx_ll_comp.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "d81382f19b2795d6580060e49b084a26454f8991b601bf0c07ecb04708d23dbc"
+      },
+      "file": "stm32c5xx_drivers/ll/stm32c5xx_ll_cordic.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "72362f4016b8cc5f5a3ec2b889d548715d8387c7e49d2890a9087b2aad86eeb5"
+      },
+      "file": "stm32c5xx_drivers/ll/stm32c5xx_ll_crc.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "f85d951bf09341f499f9cff7d3675e20ab7916bd885735296496b5d7dc4b3195"
+      },
+      "file": "stm32c5xx_drivers/ll/stm32c5xx_ll_crs.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "483e7c1a34ed4eff5dcbe614a48b373cd80eb980fac982a3bca97404439428d9"
+      },
+      "file": "stm32c5xx_drivers/ll/stm32c5xx_ll_dac.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "dc109f8c20fd3d57bb72eb5c699ab6928342d9d20a91300625c1cb9ccf89769f"
+      },
+      "file": "stm32c5xx_drivers/ll/stm32c5xx_ll_dbgmcu.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "205705fca955cc6cc025f9f9c37b1910ae6371b010c924741391c50b5c53f1ae"
+      },
+      "file": "stm32c5xx_drivers/ll/stm32c5xx_ll_dma.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "d97e11d1884197830a976ac661188e83b2896af50da6aa869b9e34c85e9b3f5d"
+      },
+      "file": "stm32c5xx_drivers/ll/stm32c5xx_ll_exti.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "05582f7cd7225d1190b19ac0ebab4630fd3e3449d50a29d9ed0a894c7f6e3fc6"
+      },
+      "file": "stm32c5xx_drivers/ll/stm32c5xx_ll_flash.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "eade59060ea3ce5d987e52aaba2120fad4cd11818aba70ad597187e83df82c4f"
+      },
+      "file": "stm32c5xx_drivers/ll/stm32c5xx_ll_gpio.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "4c8195ca54250f99ed60e3af2e1268bbba59f48a0922206b62b0392ae2d17285"
+      },
+      "file": "stm32c5xx_drivers/ll/stm32c5xx_ll_i2c.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "0a624b50e3307089e454923f718bf34927bb1f31d9efa3b2de279e36d5c8955e"
+      },
+      "file": "stm32c5xx_drivers/ll/stm32c5xx_ll_i3c.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "bef91249d83891d56078d4f7e91d23461525b41c91dd0a5f3d6f2145bd61c960"
+      },
+      "file": "stm32c5xx_drivers/ll/stm32c5xx_ll_icache.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "e306ee6c8476a1ea02dec48cb7cde65338767bfd9e496edf6fff2f39a2325ef8"
+      },
+      "file": "stm32c5xx_drivers/ll/stm32c5xx_ll_iwdg.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "a148bd9e8f922e4772e2e1cc0eb0aeab4900e7e297edc8c60a24e1cf06ed1069"
+      },
+      "file": "stm32c5xx_drivers/ll/stm32c5xx_ll_lptim.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "1f50c5a4bb0e76034df8c1a137f4016f2760a5abdb17108300cc58a0ffc510b0"
+      },
+      "file": "stm32c5xx_drivers/ll/stm32c5xx_ll_lpuart.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "0d573f936a186780c67d5ef4427d7ce84a7ea76f54c48cac668ae145e9aea522"
+      },
+      "file": "stm32c5xx_drivers/ll/stm32c5xx_ll_opamp.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "c663d34a9d32b02789faa8dcb7d6eafe4fc39daddbc4b57e915dbffd42b7ba0d"
+      },
+      "file": "stm32c5xx_drivers/ll/stm32c5xx_ll_pka.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "0aae2ab3279bbf209514f43264f5353f8c138b8a2dbc3fc0e9aaa064bf2895e3"
+      },
+      "file": "stm32c5xx_drivers/ll/stm32c5xx_ll_play.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "eacf33ebfee5e85acd56b79d5446c47e984c5a9dc41eaf0e90a75968c46e8d86"
+      },
+      "file": "stm32c5xx_drivers/ll/stm32c5xx_ll_pwr.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "074facdc69309e5836063f5d8d4ad7f7b3e2529290df235a4bf843f7b10d07d8"
+      },
+      "file": "stm32c5xx_drivers/ll/stm32c5xx_ll_ramcfg.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "3d34b5fe5a94805462f61ba2fb9b8ad7adec0826d18915ff993842c6d6587fc8"
+      },
+      "file": "stm32c5xx_drivers/ll/stm32c5xx_ll_rcc.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "a442edeff4c1e72da91b27718e0e3ac5f2b6f4e0b9db416bde16dc31ece50cff"
+      },
+      "file": "stm32c5xx_drivers/ll/stm32c5xx_ll_rng.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "5aff7b6f368ea203f1e83f66b50a182749b960b56c8156b1a2821281f3aa3f07"
+      },
+      "file": "stm32c5xx_drivers/ll/stm32c5xx_ll_rtc.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "feea9cf187a7fa2f40ee6eb127dbbfd4f065dd88e7dee9be282890cbcae0fabe"
+      },
+      "file": "stm32c5xx_drivers/ll/stm32c5xx_ll_sbs.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "bc64c4e1b6297712f58b6cc329149d169fc418b99df7b9c427113485bcc2cd15"
+      },
+      "file": "stm32c5xx_drivers/ll/stm32c5xx_ll_spi.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "4a138e02e455fc7fe49b32bb28ae28cbbd18ec31986ef3b177766fd3d8202d40"
+      },
+      "file": "stm32c5xx_drivers/ll/stm32c5xx_ll_system.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "ef5f65efcf5c666694028fdd9fba6f728ca4c1ec5bf96f44c1cb99ef82738f61"
+      },
+      "file": "stm32c5xx_drivers/ll/stm32c5xx_ll_tamp.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "b7969e5d7012c3f311d6c75b7eb01c6b295d7b9c1b98b940ffd6f7246c78df97"
+      },
+      "file": "stm32c5xx_drivers/ll/stm32c5xx_ll_tim.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "60f7369880cd86745d85396279a04a24b80d7b64e16043dca7658fa61a448bd8"
+      },
+      "file": "stm32c5xx_drivers/ll/stm32c5xx_ll_usart.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "0685a9500afa324ab542e95321c5cec1d3900e18c0fd3d03411b3d8b53b3ef46"
+      },
+      "file": "stm32c5xx_drivers/ll/stm32c5xx_ll_utils.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "b964a72fed6a28566fe7bdbdd3a78355f4887b74f277472022b2aae12ee60296"
+      },
+      "file": "stm32c5xx_drivers/ll/stm32c5xx_ll_wwdg.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "e0e3c61986706d68351364b3e407d889e0daff3287a7c247fbcbc9c61bf36c94"
+      },
+      "file": "stm32c5xx_drivers/timebases/stm32_hal_timebase_rtc_alarm.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "cb33537342487638a2c4b5ae10089d053c1c70ba87098232c4db7966281c1ca0"
+      },
+      "file": "stm32c5xx_drivers/timebases/stm32_hal_timebase_rtc_wakeup.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "dc1328285bb5ebfa532651f29312d8476224004b0356b33f614621ed85634f11"
+      },
+      "file": "stm32c5xx_drivers/timebases/stm32_hal_timebase_tim.c"
+    },
+    {
+      "fileGroup": "RTE",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "a328efd9882902c1fbbd03782649993a111bb46ec0f19b7f3acfbf2b411e01ea"
+      },
+      "file": "user_modifiable/_debug_GCC_STM32C562KET6/RTE_Components.h"
+    },
+    {
+      "fileGroup": "project_file",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "24c09ffa5c6f4890f9c96e53203955c92aab3645ee41fe61e84c05d48c5579c4"
+      },
+      "file": "utilities/syscalls/CMakeLists.txt"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "242c2f48df5d54503562adfec5065e8d086ad06f4c5cc22da125f3b6cde47a52"
+      },
+      "file": "utilities/syscalls/LICENSE.md"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "aafca9b6e12d5e60b4bd20de5333756975e72e8b032cb3a75068bf6d0c32a65d"
+      },
+      "file": "utilities/syscalls/README.md"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "004124b1e9bc7d5198d338dea8767b000a1e7abb5c4f9a71e84d445d4e2292e9"
+      },
+      "file": "utilities/syscalls/Release_Notes.md"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "a87cf836d422e7458781260ad0a65b66b6c19bb618b970429ada865173297b05"
+      },
+      "file": "utilities/syscalls/SW_Security_Level.md"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "7b5dbfafc500f769610acd49a2ab1ba3511bf258efe53275f9df712ad98326f2"
+      },
+      "file": "utilities/syscalls/syscalls.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "afe5d245568bfd342e3110b81fd6d9e791594e0f997359df27ef1b908a2e5597"
+      },
+      "file": "utilities/syscalls/sysmem.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "9d348dcb852b02b39f978de3fee59dc007dc50bf47d71e736885ece7eaf3db5f"
+      },
+      "file": "stm32c5xx_dfp/Include/Templates/stm32_external_env.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "15239b873949523e381bc18e7d92952a027ddef7e13926272ffbb9b8383d382d"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/system_stm32c5xx.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "13ee7704b2a040948f9def7dae5b7b195bca143e9db4278237bcff8eaa6e95cd"
+      },
+      "file": "stm32c5xx_drivers/os_port/freertos/stm32_hal_os.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "9b795ac3ba14d0cd17a30bc62bf0ecaed9d1dda11132bfd12db8c369b4556106"
+      },
+      "file": "stm32c5xx_drivers/os_port/freertos/stm32_hal_os.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "6f9e60a107654665d6eb498d7ca2078e7da51d5147029d8bf4dc4a3c90d6fc9a"
+      },
+      "file": "stm32c5xx_drivers/os_port/no_os/stm32_hal_os.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "0459a38ad4b3125634704ce4ab1e3952052317d209ba6f264896afa9868ac625"
+      },
+      "file": "stm32c5xx_drivers/os_port/no_os/stm32_hal_os.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "94d43c6e82ffc48ead1842c753b1e05e61185f11fc88168d0b4875cac3aa8c2c"
+      },
+      "file": "stm32c5xx_drivers/templates/common/stm32c5xx_hal_conf.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "811b45570fdc34fc5ad7b308625795b0a8c2aff53c1a261694772df6b7fb205c"
+      },
+      "file": "stm32c5xx_drivers/templates/common/stm32_assert.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "93ec2507679f9de5598092fe148fe05aaad01a17b7e3f167701ec511b64ebf78"
+      },
+      "file": "stm32c5xx_drivers/templates/common/stm32_ll.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "028563f8b0dfcec15fcba22fcbe99ad6176653cea5b9abba64dff29a39156e1b"
+      },
+      "file": "stm32c5xx_drivers/templates/os_port/stm32_hal_os.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "1e3b210f642472c0ff5a45087da42ea506d472818e89521e6e3072b84de63226"
+      },
+      "file": "stm32c5xx_drivers/templates/os_port/stm32_hal_os.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "098a95da7e00e575ad18083621ad582f014cdbbe2a5789165d6bc8a9cf5c401a"
+      },
+      "file": "stm32c5xx_drivers/templates/timebases/mx_rtc.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "95b509716cf72c8222da31bfc0898bdb6b691e2be13ad136a7f35a40a1f3f96d"
+      },
+      "file": "stm32c5xx_drivers/templates/timebases/mx_rtc.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "a299153fefcd6d01d5200b7c4109f46ef15d681768112badc0fd142bc28c813a"
+      },
+      "file": "stm32c5xx_drivers/templates/timebases/mx_timx.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "f89694e9e978f572c01ec49ce7fc517cc4b82f03ea9e2e0a86821dfc110578e9"
+      },
+      "file": "stm32c5xx_drivers/templates/timebases/mx_timx.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "1295d2d0de07c6076362e9c7d88d97f3a458d93164f0362f742f5530b512804e"
+      },
+      "file": "stm32c5xx_drivers/templates/timebases/stm32_hal_timebase.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "d66be0da4fb2f2992c741a66c0bc60fb145d004465c3b5d413f0d418ea8cb1b5"
+      },
+      "file": "stm32c5xx_drivers/utils/fdcan_timing/stm32_utils_fdcan.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "d994bce3be0587b7b5271b74372fc67aa8a4caf5d79c167434f9b6c18366cf35"
+      },
+      "file": "stm32c5xx_drivers/utils/fdcan_timing/stm32_utils_fdcan.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "377779aaa97ef893124ba9fb8399f3f378ac3cc64db46158615e05990c68b2bf"
+      },
+      "file": "stm32c5xx_drivers/utils/i2c_timing/stm32_utils_i2c.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "3780b939db7ba9b37b90b904264426df179d4e19431e5fda539ab4c59cb445ec"
+      },
+      "file": "stm32c5xx_drivers/utils/i2c_timing/stm32_utils_i2c.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "bd803cf1d5a551046137a54375d2ec27aa2dde79df92f9fb42917853c0036f1b"
+      },
+      "file": "stm32c5xx_drivers/utils/i3c_timing/stm32_utils_i3c.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "eec0b3bc0257d37cc0a6a0eb6e604c7ee58c1132a19e46adeac5cbef7904b167"
+      },
+      "file": "stm32c5xx_drivers/utils/i3c_timing/stm32_utils_i3c.h"
+    },
+    {
+      "fileGroup": "RTE",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "414ef67348a05f8121894fcd756f10f1175358e1d47e0b7fc9eab8674114c77c"
+      },
+      "file": "user_modifiable/Device/STM32C562KET6/startup_stm32c562xx.c"
+    },
+    {
+      "fileGroup": "RTE",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "fee467fbe9f5eec359939c59227ccdf87ad8ea18655ed4573ffd036693627562"
+      },
+      "file": "user_modifiable/Device/STM32C562KET6/stm32c562xe_flash.ld"
+    },
+    {
+      "fileGroup": "RTE",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "15239b873949523e381bc18e7d92952a027ddef7e13926272ffbb9b8383d382d"
+      },
+      "file": "user_modifiable/Device/STM32C562KET6/system_stm32c5xx.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "c04a3643e27afca2d5637b37c15d18e3f134e34077f61d3dc2e66fce683b259b"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/cmsis_armclang.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "4baa9ae2202b66f2a38cb681ccbf4d744e9e2167b57d97c1c3cb193d8e89377f"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/cmsis_clang.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "be85246cba0b7ebe038b1f0f502646b08c4fe8188addd8450f9b3478928052fe"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/cmsis_compiler.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "d8910101d0fe12d702bc88b9b9fd06ed0b969a0a52d8a7650cc8d36e628346aa"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/cmsis_gcc.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "2074d227fe3aca8c10d50fbafb4ad0e58e4d8b6021a14b1a7ba9a3a40cb7d509"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/cmsis_iccarm.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "2d562b242ef2ea52061a046fbc8cc77f07c2453e9fbff4f7a8cd5d24cf5dcf0a"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/cmsis_version.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "3076d19ee448d9f428279ed7b0ee65ce56b7cc97fe47902df0c6bea468ae2539"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/core_ca.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "e740cbd04a137c1c3b5548615ed49705aaa05da19e18769dde1d03c4a0080dba"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/core_ca35.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "ea69480e9af8c01d0807178bda59806e31c96dadfdbf5b41d4e0cd3b71103a5c"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/core_ca5.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "7dd7476596733c61fd32038644bf48c81a36c1b5d16bad09637beb92a2cd8f36"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/core_ca53.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "e373496f89a26aeb7281eb4d1a6c4c6acd7fd5983e8dc5905036fbc038993c16"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/core_ca55.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "797d52c056826e41f01e860c5b60a20972192bb67d36cb1e224ab3c1654125d4"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/core_ca57.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "a4954659e3f1f8adf093d1c69d4c17af6a490cea66dec3e4a386eb2591dabac0"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/core_ca7.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "20130a6c4f677ee26575537cb442c74390a431cb97ee98138d3fa0226b363423"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/core_ca9.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "7ad6ed17206a7cb99bfef0ec36411620fb2ba9b4ef0cc1152b0e68c7db62348f"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/core_cm0.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "3a01ca99a202b3c2acf476e9523181c9f6ddb027fa8e097c0be0037b213c8f23"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/core_cm0plus.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "d5c5fade64174a97e81156e765cffa867aace08ccd66617bf5622327e1ede099"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/core_cm1.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "8d2fb0ec0e59c664392591fe703cf7243e50969f05d9c6c4e4fea42cb99032cb"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/core_cm23.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "00c9f5f9b9244661549e0ee7d4fa0e82de049f40c17902c201c1eb00fce70936"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/core_cm3.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "7adc886fe76e3c31094ff610fbc65a145088af3af1b96c94a2d6aed1561db4a8"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/core_cm33.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "dd016abaf12b6208834da70c3580919374c69747c090d05b08f39dfeda704d33"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/core_cm35p.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "5d6f71c32258821ebf371045a5670fe74a1cab49318f8df75344adfe4813de04"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/core_cm4.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "62687065984cfa3b00a90fdb54b8b61bfcc8a6bb7a7abf28369fae3752abe028"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/core_cm52.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "ac38ec8b962e3495c5426dc450d04c072944870d64738ef409cc91235d47aa76"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/core_cm55.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "2927d0c055445d19cef7d311e076961ffa86f7af4bcbc5673dbd14d9c160ac29"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/core_cm7.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "0b4f201a0805be2f295d3bad003e9a57dfb6da645906d2702c1b037a2e04d783"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/core_cm85.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "14a4506d1f5d0dfe45707617994b72c68b761521c57e8fd99233c34a1d449bb8"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/core_cr4.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "d8f47a9c76bef37fa020dcd51bb443859478684c1e670c928273dc663c59e7d9"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/core_cr5.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "6715e2ffcc8cf1951ea8bf0a350610a45f514f2dc05a4b4d30bedc9d1703d3f1"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/core_cr52.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "e4b3636891e283dc63ea945fdbaabf8c590a63c5fa435bf69dd80269ff1b92ba"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/core_cr7.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "c0e8c5d8dfa3bb6bd6dafd0cdc2e0bc232925d467cd226f8a5cdc198909a1a5e"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/core_cr8.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "8a42600f7afd149a6029cc147f0aa7e48ad016b1729d87de24e29b74163910d0"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/core_sc000.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "7846ebbc73ded9559195026f7719a6ffa7646cb0fd2de8a5927812b9ce8bc944"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/core_sc300.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "38639aa6a69b2fe88ce21f69bbe58a4318c8bf5ef945f9303376091cb271fef3"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/core_starmc1.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "0eff1bae4abf81f8c75cd14553d4bd9352187b9152598680a16c0e2383bfd500"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/core_starmc3.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "2bcc2a5fea0567eff96dd3f2fd197b88feaa144bfe0df6146abd802701456d3b"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/tz_context.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "e3d9ca1a5deb82e47fd20e657c8080b55ffac1a39693d3d63a535e9421b196c8"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Source/irq_ctrl_gic.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "9513b70d894d526586aa97135bad82453cb4f491fccf29a0769bfd435e0b0017"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/README.md"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "5f35cefcfe13a793c8d29490f64837d73a2d992ab4ece7877b3ffd979012a72a"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/requirements.txt"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "2d698e03b63c296ab52e5e859af2980c18a3f47eb3e836f84028bbf7b70a172c"
+      },
+      "file": "arch/cmsis/CMSIS/Driver/DriverTemplates/Driver_CAN.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "e43ad21a3c34f5bf49237c8c93ceb62e125b6dcdf8d94fe7fb813d35a2d350e9"
+      },
+      "file": "arch/cmsis/CMSIS/Driver/DriverTemplates/Driver_ETH_MAC.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "cf91b5dc1cd6f03dbe30056377a7ad95d2ac020ff7b1d35ed0323de2d682df11"
+      },
+      "file": "arch/cmsis/CMSIS/Driver/DriverTemplates/Driver_ETH_PHY.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "cdf3f8982da019176faccafd025994640cb0502149a5287ef55d63135209e4e1"
+      },
+      "file": "arch/cmsis/CMSIS/Driver/DriverTemplates/Driver_Flash.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "0e64ceaeb02f5273e99e66d4516199fdb37b378b6c8541c40c3f4080ff5c300e"
+      },
+      "file": "arch/cmsis/CMSIS/Driver/DriverTemplates/Driver_GPIO.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "871a822c47339f93f500585d7d7d5234ae22cc75aa24f91b1b0b3351723c0823"
+      },
+      "file": "arch/cmsis/CMSIS/Driver/DriverTemplates/Driver_I2C.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "ef26c6380ae486a50369a8fa9815577a480e4d2c0e714497e1816af054ecc2e4"
+      },
+      "file": "arch/cmsis/CMSIS/Driver/DriverTemplates/Driver_MCI.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "89ad2d33e0fa621c9ef37b9f595cb030130f78b76ab12dcbfb12c02e6987ce9a"
+      },
+      "file": "arch/cmsis/CMSIS/Driver/DriverTemplates/Driver_NAND.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "81866c35c135ba906ba15da8071627067d0b310fb2c9c36dbcfb06a4c4254aaf"
+      },
+      "file": "arch/cmsis/CMSIS/Driver/DriverTemplates/Driver_SAI.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "a10c1d2e05809747a07b795010e69f4db4d15db0ad5abd551a66ec1cb49b8a99"
+      },
+      "file": "arch/cmsis/CMSIS/Driver/DriverTemplates/Driver_SPI.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "a9d8e6dacfacc2cee826299b42923fae3a97ca4f89550e8459a30ea92e87ab17"
+      },
+      "file": "arch/cmsis/CMSIS/Driver/DriverTemplates/Driver_Storage.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "285aeb0bb010e38197b626e5589157d67480dc881a7264db394b1eadff692be9"
+      },
+      "file": "arch/cmsis/CMSIS/Driver/DriverTemplates/Driver_USART.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "76e1c70a5d5492d2575f051bdebdff04ff6e73855f5deeb0c581462d6c416aaa"
+      },
+      "file": "arch/cmsis/CMSIS/Driver/DriverTemplates/Driver_USBD.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "7c07a8f2bc787b05857a45c120e62192a047cadcb6d0a9d1f41dc98b36cf2cb6"
+      },
+      "file": "arch/cmsis/CMSIS/Driver/DriverTemplates/Driver_USBH.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "3282c09b4cc28c4bd541f775e9be107339d0f824a767acd1b753bc74d62bc1df"
+      },
+      "file": "arch/cmsis/CMSIS/Driver/DriverTemplates/Driver_WiFi.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "e65cded15637d19f7faab80185f005b12a78992f98715da9c5c4fb14ae4b8423"
+      },
+      "file": "arch/cmsis/CMSIS/Driver/Include/Driver_CAN.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "eb32e5589b32a3160941c60b638a474c0ae23f9c63eb04143aa31908a4a70a4b"
+      },
+      "file": "arch/cmsis/CMSIS/Driver/Include/Driver_Common.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "af33709a93ac58be35cdc354b9e5271cd7f5cf3e7ea4838da8797d483f7f5cb4"
+      },
+      "file": "arch/cmsis/CMSIS/Driver/Include/Driver_ETH.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "5a6f6fef931bd6d073e8011b8c330d9e9d64eb1a953e470c8b3e2d44471d3a8b"
+      },
+      "file": "arch/cmsis/CMSIS/Driver/Include/Driver_ETH_MAC.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "2ddc053df6244e60b7e8c31f635c79a1b39337b4088fbb2d937d88f8cc8c3a20"
+      },
+      "file": "arch/cmsis/CMSIS/Driver/Include/Driver_ETH_PHY.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "c8522e9df2dbf4847c177d77b4d157145e83591ae267fe45b566c2acedeacf02"
+      },
+      "file": "arch/cmsis/CMSIS/Driver/Include/Driver_Flash.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "cfe716618b100d6689b4fc920b57059fd063147c6ec723cc14df0f0b0b4ba2a9"
+      },
+      "file": "arch/cmsis/CMSIS/Driver/Include/Driver_GPIO.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "127d76d4c32daf1c487fd2b0fa79c071af97c12c6664275461e3138fd1c298fb"
+      },
+      "file": "arch/cmsis/CMSIS/Driver/Include/Driver_I2C.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "1e0a7fd3c70cd6be22e3230b1537ea665f4c3af92f3b3cd7b59d02948ba152b6"
+      },
+      "file": "arch/cmsis/CMSIS/Driver/Include/Driver_MCI.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "45107f1c342ec348cfbd1a348af390161c06395df55e349279fe7b0a66d9ab0d"
+      },
+      "file": "arch/cmsis/CMSIS/Driver/Include/Driver_NAND.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "b1d6a2ea47c5a86b5edaaf96c1cc109e666c7b650c02c48dc15d338548da1387"
+      },
+      "file": "arch/cmsis/CMSIS/Driver/Include/Driver_SAI.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "8b37faf9235f09f7b64f3aa01620abc45e6969a4be470dd197aac808dedda080"
+      },
+      "file": "arch/cmsis/CMSIS/Driver/Include/Driver_SPI.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "e9d4158c19b0fcd76c144328b1ebc2150f8a0ac7f3f59922a77ae26b3580e0c8"
+      },
+      "file": "arch/cmsis/CMSIS/Driver/Include/Driver_Storage.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "abb69451384f28eaa9fee6c2b87f1749fa21546901400213f21176bd0dcaaf8a"
+      },
+      "file": "arch/cmsis/CMSIS/Driver/Include/Driver_USART.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "be5984cac459431b22fac0ce8c8a5672672fb660b81123ce61babd33be55b5e4"
+      },
+      "file": "arch/cmsis/CMSIS/Driver/Include/Driver_USB.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "3a2c0f1a5dba8630214ead0b9b2d38b704603b67f83ad137ef627a91c92c648e"
+      },
+      "file": "arch/cmsis/CMSIS/Driver/Include/Driver_USBD.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "42e8cdb2de8bafa1ee10da2e25f2d8d52832665f9ee872d077634d122dbad778"
+      },
+      "file": "arch/cmsis/CMSIS/Driver/Include/Driver_USBH.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "f5c2114a4a6c0f50493abc798eb0bc6a3eedb06bed113b5b0d7524ad8d34e04d"
+      },
+      "file": "arch/cmsis/CMSIS/Driver/Include/Driver_WiFi.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "0de5e6ff219ee13bcd1b1ca2b6446d68cb56b6a11e16494e9577bb2ffdd52a70"
+      },
+      "file": "arch/cmsis/CMSIS/RTOS2/Include/cmsis_os2.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "7fe50f667730a74087d3c94ba9443d4c5d7c14a8f7b6c1429bec2b0daea316d8"
+      },
+      "file": "arch/cmsis/CMSIS/RTOS2/Include/os_tick.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "504fb9921472f727fe43ff13a2ad514f5505a3221a169ca3a8c4aadeb6ea8ee8"
+      },
+      "file": "arch/cmsis/CMSIS/RTOS2/Source/os_systick.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "04d552de2fcf09bdfa9113f15880f2c0d4575c2f9ba65bd18a8f728c6cf9030c"
+      },
+      "file": "arch/cmsis/CMSIS/RTOS2/Source/os_tick_gtim.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "feef7b175dcee5fe61b626ed230bea26020a3b0c5ca0858984bcdd590c5ee9f8"
+      },
+      "file": "arch/cmsis/CMSIS/RTOS2/Source/os_tick_ptim.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "2ca16ac98b5b1a961947be459cd7d8c2b2a7392abd0511297177cf132e310094"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c531xb_flash.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "779dc32238a528cea2fe7a6e281c85f0e4245e1d7be37fa710fc20765fbcdd9d"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c531xc_flash.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "bce933efae050e8727034a4e7e19e683488f1725a1ec2f48b5210957eedc59e5"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c531xx_sram.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "5a937b0c3a649928c6b64e2180b1d889e293f79d574fa5ed1dc2dd2844b07c0a"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c532xb_flash.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "4853e0c2fd3f969fc346cc094e29a4a71fae76b9853d09d8fe311e0331371e46"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c532xc_flash.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "e8cf34362dba7e74a8aec0647e4bc665d9c6ff9a82ea385c4ed43b7c8b4f4e54"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c532xx_sram.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "579ccd0ccb1333010ccbaa7f0790184223f3a7c6fb77acf8fa16944c8a491129"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c53xxb_flash.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "2c6423b9b55a70dfd3f8fc36d64893dff6fce735154ea30fbf8cf7de1afe1513"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c53xxc_flash.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "28aa08faf84e1b921130841eceb28e5a731c7c60863c9d3d099af2ff0ed81407"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c53xxx_sram.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "dc19c7fc36911ee4b627bb2fd4f0bda4130b6e0b5e1f062f873ce47c059facfe"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c542xc_flash.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "1cfcb7c60d25d076141c7173d14965a426353c807b1955319c581748f1421b75"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c542xc_sram.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "c473610e6850af256e91a8fd78378a7ee15fee0e36e1d7cfdc50caef56faa6ba"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c551xc_flash.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "f11b865a71991c93779863d5e49e605e2d7a258a9804d1d21b2fdba7559934a0"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c551xe_flash.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "c6dfb97d044243aee47a65fca4519db90eac19fb9aaca593b0a035e4374a4dd6"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c551xx_sram.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "cc4421e81cf87967c0d81761c21526acdd214e976495609498b2f52f31d0924e"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c552xc_flash.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "39852542b2e8dee4f5564e8bbd497c8e28d676052854d046d8a4a387a62a6e0e"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c552xe_flash.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "8803c9e110b713587dbd6ece5f339d88859a0d427c366f80a564e851b340ddb0"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c552xx_sram.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "6ac4e36d00e577f7a881bb06dc0375c7b752459d59a08a57318b49311f6e2ed2"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c55xxc_flash.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "0da2472e9461f120d7fcf8db7d552b00e2b03096c990249d32f6fd3690444f60"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c55xxe_flash.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "827d82b55b722b0c29dd2767b1e17855bab76852dac5a91074fa85f4a346a586"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c55xxx_sram.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "74e69aa17282903e5c6d59c679e121696c14e86db35cd29e8bd21a3d9d80fddf"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c562xe_flash.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "e8962a466967f7105c5fee47c44bb700b8b4ebe98b10fd8784f675c082028b00"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c562xe_sram.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "f1d94306bdd950c5791105dbaf537074c396ed5951310405c523a572113fbe80"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c591xe_flash.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "a49f9a5104c81da2a54e312db2a74ea92422dd414abd87c82bb487bf3557685f"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c591xg_flash.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "92e40c292f7d04f8424546122ac110085fab2231e5fd247df124b6de1a766a2d"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c591xx_sram.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "53c10dcf93cd69d70ca4f0fcd6ecd2a5e27ead55e56b191fb0b21564dc1d1dad"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c593xe_flash.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "10f182d3646924061a2322ad2edb3a2bc0c8032befd72c6ef2494453e828c9fc"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c593xg_flash.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "367f639f28162f53b5a2c1abbdad7fc6fb0371160881ed4f9d7cbfdb3212c1fd"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c593xx_sram.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "9a25443128cb24420b1cd7c623f4a52e29842a5313824846639d34fd754a527f"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c59xxe_flash.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "f87b806feec56ad7f3e8277ad95b12b657d1164876ade80404f978dbcf8918bf"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c59xxg_flash.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "459f5e97c787b2838741be50fb881f6a9004e0606364f18929040f099be5b159"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c59xxx_sram.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "d4b4ad5c8ad682cbb65c0933a1d9867c52e2cd88bbd32b6f04eef8ae2006d57f"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c5a3xg_flash.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "200396baa36a96c3af2e411bd203866af03f8ece5fa01adadc05709c2c46c809"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c5a3xg_sram.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "50cd4ee3ae3c332ef0efabbe952901fd5d339c0e0e523a3e30d93ba736d1117c"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c5j1x8_flash.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "4ba92dfd7d82f8c67dfc140e88c15578f87b6dc713dda7378fd5462e104d8f42"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c5j1xb_flash.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "6bbe2b79f8bf8cd0c7724e4451a8845f4cd3509005d491c0e2a134e872a11f0b"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c5j1xc_flash.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "d510a74aba8c30c17879856ec832158e7a2c1ebb62f916d6fdc2f43533f155d2"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c5j1xx_sram.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "aa3c255eec70e22f1e2c19a5b11a45c8e02a2ceb6fe3a5039c2b437939d30fc8"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c5k1xc_flash.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "125ad1b2203cb4fd23baff11bd03b17eaf7aa04dbc61ef332afce152cdc65a3e"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c5k1xc_sram.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "f4646cb8207b7ca32495388524591f4baa043ac6d6da58b68af8152d059642c6"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c5p1xc_flash.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "d4ae28a4e73e953987d1cea3095b151fe38a810102c3cb4cfd68291776c9fd6b"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c5p1xe_flash.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "90c07fe6afa2e792f552573e4a827967d4a6a4bb8edbf7ebbaa7951feb1ef55e"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c5p1xg_flash.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "0cd7f4a1b6bc5017d2b184fe86a44e65a430fe049073dbee2b305b6fa8e3608e"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c5p1xx_sram.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "7a197f34199f03a3855215edf8d040669e5ba6e172c6aac3bab69ebe04bdb45c"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c5q1xg_flash.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "f074aa951fe31c538708dff7ad96056d2b4fffb0c31ebb4a150dc9ebaccfa0c2"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/arm/linker/stm32c5q1xg_sram.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "5277278a787f12894bf68d858669f6d22ac2061e1a1a3232cbf03518f7e707c7"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c531xb_flash.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "51da01da0396a12715e28e116dca56770209897d6cf637898aa59f7d7d84c303"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c531xc_flash.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "849adfb0ab86416dd8cdc9c25c7a41848d34cb1580cbeb9037ff3bb6f3bb66cc"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c531xx_sram.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "950045f49aa3bc325b6b974fa9cc7a3abd72eaff1666099abc79f96181585ff2"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c532xb_flash.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "cbe6502188c1fe0195f91360507955689d852f0f82a6b543aff2f6663001325c"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c532xc_flash.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "52cb6894b4b03a8ab6c7e8640f113febe3549eda7325cdbcd0fea8712f7b5859"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c532xx_sram.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "73ee990f98b390136d194ded70725e803d8c283687e025ad057816f885615e58"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c53xxb_flash.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "517487e22e97478ec8945070c9917eb6a90fafe2ef7e7fb377d62b5f51e1ea6a"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c53xxc_flash.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "05b9db07f60ad32bf4b9c9b8d5ffe37de42904f82a3410a143afe0422c4c05d7"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c53xxx_sram.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "a705a813a146c1303bb3d07633931b44c7fcff8cdac334881861ae051a44d6de"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c542xc_flash.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "9dccdae3d2de08fa6894f39a5f5596876868da5bc259810e269bf1d700ed9590"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c542xc_sram.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "c83b3ee08c2b449224ac4fbf9572c709b579245c932c12c57efdb78f726b1d2b"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c551xc_flash.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "212c7c34ee1ea5e47ab262b2353d7b046dee8b8651e3c887a34f4754c6e55a5c"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c551xe_flash.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "dfa3ad1c62a96f033f0306eccb62cb84ad84b2611f4638704abf5a37318283bc"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c551xx_sram.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "7861365f30cf5f484cfabdf919bbbe647b82a36eff1b3b8b97b10036378aeef4"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c552xc_flash.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "a2414bbc16ba82f03b16ac82dbdafa4b954a092b97ff7388ebb3575d03b3fbc9"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c552xe_flash.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "6b543ffede9eac8c10feff0a5fe152f0d72c474729115734e1860da0a5ae4e68"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c552xx_sram.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "9c513c008789a9fd58178d399d041b276e3e7ae3a47d6b3b549081585b974ad0"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c55xxc_flash.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "b859a0145deddbcf6be5ebcd810a85563e872a3346675b4d4e049bc39bdbcd6d"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c55xxe_flash.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "caf876ae580e991fe9565fc8dc3d739c6fe9bd53cefef97f567a77644549bcdd"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c55xxx_sram.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "fee467fbe9f5eec359939c59227ccdf87ad8ea18655ed4573ffd036693627562"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c562xe_flash.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "93b811cc91d6108d41f8032fdec76d0d251a75f0355be509e91b645b5aa77fac"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c562xe_sram.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "91cfaec4a8863e6962d616e58486958d32bcf618d30d9d4a0153a4698cd22344"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c591xe_flash.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "e381b372a7601a5e57366dc904b0aaa0555dc1c97312e9dee3a19161858279c6"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c591xg_flash.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "d90dec9cfa10231fe9afae17d60066b203d44373fb407ffbde79a6e612f82ef4"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c591xx_sram.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "2c4eabb15d9061b7ca6b97bdc9cca7889b1e51fceda0607d99b9fbd6f890d781"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c593xe_flash.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "2d7fd55b496bc8505f7b84e228a5d14499b462c4029e5bca845195201571f0e0"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c593xg_flash.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "1666ceb001c8b237e5667e7b4f1fbf0cf0650e462c6b3c9b20e58879b66d649c"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c593xx_sram.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "c4f276dc64a2e2b4b70e86d33678eadf8de3176c311fcb68aa78be10aec95d26"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c59xxe_flash.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "c6de0d9d11910c866623f23bf5c4d031928cbee564bd1f6380e83f0be26025cb"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c59xxg_flash.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "1439f91df8a10335d2e563c7a790c63624e8b5181b1240712b6b1b3c08556e39"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c59xxx_sram.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "595b55e52b1ee483c8ac377c3d651264c0ad0b8ce45510d0fdc1c4e061d913fd"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c5a3xg_flash.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "3efaca2fe59db4e92beea716d51fed77e9b79d970aa1a6deca87e7309ae42709"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c5a3xg_sram.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "269faa7bd0741b1ef3019515fdf9c0843c5e1998325246475fb4399c610ce681"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c5j1x8_flash.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "ae072099e1233c667021ee1a280780ca2482df10526bbc3b11cdc9b23f4abc9e"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c5j1xb_flash.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "af2436953c5818495497e7ad5ed6d8332b96bf45d0102c11dfb5fda73ddffdff"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c5j1xc_flash.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "8a13fe366d3ca23c0c8d35f99f463fed2249b8a22e0703ef7e2bdbe1d27396e4"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c5j1xx_sram.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "31991f8657546beceb9412be55f6c00532ec5d0a079ceae8f0490445f760e883"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c5k1xc_flash.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "7143360f93450686f4217ba30343f6cd3c116606fe14d8555438772be02affea"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c5k1xc_sram.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "7a3c9064accdc2bfd54cb43a652d5463f5b9de5effcd3427c12fc714a6e8af81"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c5p1xc_flash.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "910c7823279ca4b2c5dc740605dcf804824b3c6048ab3722f4aee19714669476"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c5p1xe_flash.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "af1617ca6d19d0c3a10c34633d5774c8410f80fd17a2887ffa03224e84fea95e"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c5p1xg_flash.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "23f105bdbea310ae71c84cd1442aaec615c3e8e56bd35ff63be59d5e8a263cff"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c5p1xx_sram.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "21754f0d4f88791ab356f96d6082dd0fc672258f208fd970c1a5e5a76b3378e5"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c5q1xg_flash.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "b790ca66affca602eee8b16fdb107c423ec1c742cef8abfa986cb7da9c0abd0f"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/gcc/linker/stm32c5q1xg_sram.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "bd87394150a2d8bbedcffc077e8485d6c1a81ff75a316883ecfbaa4d4ddd056b"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c531xb_flash.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "d531083b9c16d5c43a7a0148a2258e045f90f364e0ff66ca33b63e1340db5f66"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c531xc_flash.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "05cb1340877a80ec613c9cb2667a1c8c69b1bf8667a8b1b12966b2a7b8f2fc19"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c531xx_sram.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "97e8f2e584b3ee384fa56e64641b3ba2862237bb52ac7b98c19fc62be2bdcf7f"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c532xb_flash.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "07f3ca71829fa913df49f52c35c20f46670b7c747329303bde5d386716ee8255"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c532xc_flash.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "5a7896920f56cf1f27bb9e1356a1b706bffa531ae6d12ff08a69feaeecefbee4"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c532xx_sram.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "7fbfe263bac196a8ebdb9d10c8f125d577af773ecf51a0530a940f5d5a3448c9"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c53xxb_flash.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "10b00a3ca6753fd0fbed08360e2e0d6ee4740cd8446f3274cf2162be07f292f2"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c53xxc_flash.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "5db8e685f4031fd4a0bea1efd579ae8a99847e2baf51128f335d0bca4997973a"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c53xxx_sram.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "ceb771e9baa5e7eba340c97f57cd18040d341bd676a48a9b6d3e783ce21833cb"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c542xc_flash.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "a5bfe270abc2eea7a2387683fa3ef8d7a807501b9976aa60ad1aac5ac47f103c"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c542xc_sram.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "81183d68bf2c79114692f4c1ffc817d6747095ed7b6402cb7ab296268f9313a4"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c551xc_flash.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "74faa955deae5281e34da600677b663bcbcb25a90fe90e28f59bc792fedcbd6f"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c551xe_flash.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "935058039ee1a255bbee01b6e21cd840d901a64e520798e5171fe6996665dac9"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c551xx_sram.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "7cd013287d50d643d7da2c393929d332e6370783bcfd1a464790ea3c8de98f72"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c552xc_flash.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "ea18cda6f96ae014f761538b75a0c25efc2fb6aaba22b2711144e773eb393b05"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c552xe_flash.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "f9da46b3f51ca73935bc00c9ee4f0d8578d95d5f06c2884bb4c33b0af03857a9"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c552xx_sram.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "bd895341ced6a5651b605d758e3fb910e61ddc0a487c1cee020e9316da4b6c7f"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c55xxc_flash.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "91dcd34a45289f267ea97011f74a81f09be3f4a3ff69d7bbbc79c291e964a9df"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c55xxe_flash.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "ced3fd1704d52b23cc0f79510d79eb310e31f8f8b0922c3d8ae6e9e490528626"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c55xxx_sram.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "680d1898db90e8087d9b0dc9a6a2ab75c22f318bce35b23606bf733b1c6ad213"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c562xe_flash.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "0261f7eded52195c1ab89cda65049e5ce4fa3698d614a210b738d5f28f9f1571"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c562xe_sram.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "49ebb48347146b0ee8d0e7a4d92ee00214840b584fe62942150d5fbd2c16c767"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c591xe_flash.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "fa025df4e0ab18d121fddac3df04d082a66994ab801c7e3aafada128206bdd17"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c591xg_flash.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "d6f67198057f5451f90ac180065e756a1e57039d54cb76676ae60fd6adc1f5bc"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c591xx_sram.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "15372c04a25774ad5995ee63f80028ec19e675bb067d79644c504094866d8c57"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c593xe_flash.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "f5015791166a44b33a663c62c27b57b2ba52d062b719083fc12e30c450f17938"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c593xg_flash.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "8eb8b4e200f5dce812641209708306d67ec7fb0df1ac9ea0d1a94c816bdad2d3"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c593xx_sram.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "d7878c9e35e602d193b8ecbf7ec29605a4c680d54305b644adf20b0a598d5bc6"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c59xxe_flash.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "6d1f56b78627aab2fd6db782f242e85dd606fc3745ad26584f3f7d17dc0d15b7"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c59xxg_flash.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "d95da014f5671a9088f9c5a3e5bc424790d88663a9940afcea00af3533f8c73a"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c59xxx_sram.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "9e32a006861331f6617820e82d7548a7155c92756cd65d9fce25bcdb292138db"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c5a3xg_flash.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "c1c848ecea4c11d5a97da435a49bc6674f7bcb6c7006dd4ce6f99fd22b1b51cb"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c5a3xg_sram.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "7d94229caea83af2ec548bc2a232f1fc2b18aba55e7038c86b529d04fdee7656"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c5j1x8_flash.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "f6bd6870eca908f5434cbaa6271430f6a84da22a0a33c165e105ae75f3441d0a"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c5j1xb_flash.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "21d4c8ce850401a5daa84d72ba59c191a1945ba4aeeecb1f8c04c3c9da3b27b6"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c5j1xc_flash.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "5655924494cb0ac9e92449cb75e969c76d99e01864506bc7656662c76bd847f1"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c5j1xx_sram.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "4f1c592e27bbfc2b14ae7841174a27eed9b09d4a283050eea26bc40cd601c64e"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c5k1xc_flash.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "78fbd9a3177e56f04da5778a81916fef093e5c09adb6b64a571b5de817181a31"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c5k1xc_sram.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "172a21ca2a4f85cf8a2c28c6dbea7b1d8fc18b8a218c882254fa38b16cb0a5ce"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c5p1xc_flash.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "3ac638519d90ec9dc7ac0954cf5055516f1e701ae9448f25efaf53d2612dbd26"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c5p1xe_flash.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "3fc46d7148406945165bbe96855facf128b636f655262b57f0e50b4ae1487458"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c5p1xg_flash.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "65d86066394c99753e25329129546b34bdd3aad54b43de28082f83c0ff1a2859"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c5p1xx_sram.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "8ed2f0afc20399f96eacf9b609077f75b092cff87eca952f220921b93a75d463"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c5q1xg_flash.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "76f75bf5b21cd6505041efecbe033ecb20d61e3368bd688c1ae5c5475c17cc1d"
+      },
+      "file": "stm32c5xx_dfp/Source/Templates/iar/linker/stm32c5q1xg_sram.icf"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "d7a54063f043b6dad88bfa8fd22e3fbeeaae5c5763df5532ae576a3932502943"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/a-profile/armv7a.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "2fee149025d4d08f20fa54fe18162d24d5abc61908964501ff20f50621418a7a"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/a-profile/armv7a_cp15.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "06dc74546e6957755384ad221adf78fb6117395b3f21ff30bd0b20082a75e2b9"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/a-profile/armv8a.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "d2ae39a272520eda92f4d31c366c524b6a22e1d202031d4c5bfc048ccbd31c4c"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/a-profile/armv8a_cp15.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "31280d324ca8d6dc9d59ea00bd93ecf8f9edcc0b952af3224f2db85c065f435a"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/a-profile/cmsis_armclang_a.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "a1145c3b4862696bf416a31aa31559909738b335874715411116e581e202b728"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/a-profile/cmsis_clang_a.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "6dcc8bd32ef992b7b517c4aeb0dc44747ad17ca542e74badef716f4c4c7697ab"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/a-profile/cmsis_gcc_a.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "d93fdce71569137e3b716174ac5369e92e15ce39f5451c25540ea7360cabcc03"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/a-profile/cmsis_iccarm_a.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "bc069f480e3d6b8fc94774dce54790a2803527304b0e8361bb9cab073d495ad0"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/a-profile/gicv2.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "ba65458c3550ed2613902e084ddcd69f9feae1dfb80bcb99d50e10c88ef8c336"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/a-profile/irq_ctrl.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "4cccff04233f7690f73f760eb3ce7d98112a0b05c1f907d2cf75d0df1229e91d"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/m-profile/armv7m_cachel1.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "44294dc3e331deb8daae269793e579cc10920a9b88d133bbaf3a7af65d29f9e4"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/m-profile/armv7m_mpu.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "fe2f5db52980237fe8bafe265b660ef9caac90bae4c478d34f243e82346d1daa"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/m-profile/armv81m_pac.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "03a380248d089928acd18a2a63136a39b8fa6df456f9996d9b6280eb51c0dda4"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/m-profile/armv8m_mpu.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "1323587da9fea03c96a685a9cf60c576b4d0532b3339501401332ff8a6c58e32"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/m-profile/armv8m_pmu.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "d7425ea4ca4577e557f9ea155006f5506db1e9f6580442d56d6417549ad53b92"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/m-profile/cmsis_armclang_m.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "caefd92894f51703a229a06ea159eb905b7771b1f818392d95bccb1cd4130c20"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/m-profile/cmsis_clang_m.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "56241ce5b4798048f84429e28c1949d30bb907155f0b8351cb36aaaa9cbbeabb"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/m-profile/cmsis_gcc_m.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "044ea6c892db7a8e65664894416e516d5aa1f6461ab94026bfc3feb28fcce1ca"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/m-profile/cmsis_iccarm_m.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "b86f7ee63f5d5180fda987385ace5d46bab8311bb22e5fabe1c5d8cdde534a8f"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/r-profile/armv7r.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "b55ae640475d768ef119c7f7a4b53188c8212b71c8c31e27ccf6c60605bdd2ec"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/r-profile/armv7r_cp15.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "9582146e63bf3db218617918e3a174cba4a6c2c5f31c55a9e1ccb4704260f7e1"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/r-profile/armv8r.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "eab3fa986c037d1eab0a976850abdc5f9bd332a20dfc23e980a10bed8d208bbb"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/r-profile/armv8r_cp15.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "0dd290b817d342bd7931be047fc8573e8ada0ce097542df7f8c7b313fce5d827"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/r-profile/cmsis_armclang_r.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "d5b12cbbb29d126506b93c7fe7e2b3ba0894f6eb0506ff122c5535b311387ad0"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/r-profile/cmsis_clang_r.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "3502300039821e8f1b8ecbd7a5cc433c5ce90da41e4d71fccaec0bb1568404da"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/r-profile/cmsis_gcc_r.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "8295759ba6993f3a71c4b7cd953e75bcb59c016960670f2a9613b081d6afd415"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/r-profile/cmsis_iccarm_r.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "b055878322ed422110e8a9bfb413a3496952f087f255d8dc49bbe0b08e9cec09"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Include/r-profile/gicv2.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "bdee8e89aac7451926fa40d546c54ede13f1c13351dac1c5d2d4e24af4404b31"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Template/ARMv8-M/main_s.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "40229bca7f97948c6713171e5660a358876800a4b19f702e198fd58d4c4e82bf"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Template/ARMv8-M/tz_context.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "e372d6fbcd3f387c0863895bfdbbfc6c2f4cc94920a102290139325414bcfe8e"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/apsr.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "8178d7b8a3547b610e6fc82a990f3b184996c14d9e67516e328560c3ab77b356"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/basepri.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "849447ed0ef8302d2e4aa8ac0b33a6abc18b5f0221143773ec2b6fb7c7fee621"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/bkpt.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "9cd06bee7869b132b2cb3c3962ce76ba48941f3e3f7c1fb9f9e8713b2d0e6ae4"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/clrex.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "3360d255a7b2d34bc5321ca193a412216f9aaaddf2e17e74c0ac0dd5e586a415"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/clz.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "43007bd2854b3ea0a79f354e24b137cf76b47e04368731743068c616b5986487"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/control.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "e4c0b5249e65606fa1f493d6ec97d0b52bc7a1705283d67631c1247c6d911ba8"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/cp15.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "1c3def288aa8263abdd8617f5256ba0073cb698a4dc9bf4db5af9f0885b069eb"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/cpsr.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "cff8f2af5998d1e83ddee1afe7166fe398abad650af35a4bbbcd9025f42f8680"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/dmb.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "79e4c981e9af38d0ddf584a30e9c408133c75165119bc6a36949ec924f2f0137"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/dsb.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "cde05a77aaeaa8f18d02c839c3759ad706367b747059d462d97180fd42855d43"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/faultmask.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "fa072431cc6f8715530f88a4ae8afb0d35e98215758871e2d9f7aaa6ade35e0b"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/fault_irq.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "29c6bebf206c1c906489ac7124826d13b93fc5927c5252b2e18f60580aa4d85b"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/fpexc.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "f75b4d5987ab87cba732f7a81dde09e36b3bfc62a7276bb43d5a497037ebc85a"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/fpexc_nofp.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "0ca4d0708ead686d7030234064e9a38721b52ff622992f3a46b232885c94cd94"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/fpscr.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "4ad4a3aed5931d4d083cb20d875c9554cfaa57f7dd33ab496256e3ba09a798de"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/fpscr_nofp.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "f691fd6d50ea6d0a20c5869b67121e2e7b7b01b3b5ec5c5dabded1c4e97c08ec"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/ipsr.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "215e7426ce53f4c672070c33e2ece96a593dca157b3237a64915e447c846e3b0"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/irq.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "4e053e4ab28a3d78cc1d192286bbfa94a6cd093a84363aebf52169c2ba78cf93"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/isb.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "1697a36a655d5ab6d37e9caf018e18b14d0798c6c82fae88ddb4132d1939c226"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/lda.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "887364c68ef659d481d2610f991997198fa02c57259489852b5fafcd6d91bdb0"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/ldaex.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "0f5e1e40f561e9c212715ddaaf50159c368a31c6f95c980420e6854bf694549b"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/ldrex.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "91c9c3edec62877cc4ed3f67b1acae1a9f003876ef05d36d3609d614a7619db3"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/ldrt.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "9e5187828f0a49e1c9d14257aa496addc1c5c4f2711c835bd380e212093c9dd8"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/msp.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "49ec9bc1b880e3915990ea436fd9bd34d993b88682219f80537d32e6ed614c32"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/msplim.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "d9e5688ccea72aad5c25ef1725f36b3781c339a5395b49339273bb81102d9d59"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/nop.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "8f8241e89653688290a02b8b51b462337414c8c11a214c51016e80a08612335d"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/noreturn.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "ebc6b5e9fb9a156e77a712c63c9c7ee23dff2f416cbeff910a5549bdf431fc9d"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/primask.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "47a04428f2a3340317883b6edd7bf6a3730c3ab8ad17a740e7602d1148d10b04"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/psp.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "efdb6f93b5a1ca8a4b90b03527a1117e8b4944f85c89a6c59ffd98a9b1ae48b3"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/psplim.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "106017b02eb60c6f47ed350fbf51c4159ab0660698867ecff28e1ab8b82ff14d"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/psplim_baseline.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "aaa08f94154470f2ad664352754382b2a2a4edac41281b1f1ba9b0bc209f098f"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/rbit.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "861627307c39a89c60a56f18002e643c34b6307fac05818fd7c35c7a917d38e9"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/rev.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "a6152ece01064ab029804a89bf78849bfd3fee2417d6d3e60e497277f41382be"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/rev16.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "865af0301f6ff883a56db07bc157e253bbdb10bb82c91ad2f99d1341d3b8975b"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/revsh.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "89fc4440129fd3f481b1c4dd76de690292ab5bb40fb45e3f1e70ac93a68da943"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/ror.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "e0004e54dbb1903bd01d9cc4885faeb470ed72d2d926ee046efce9fed660ceaf"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/rrx.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "edbb605cc68b292011278c19323e958f9147a56a20b88bae5d5aefb69ca3f313"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/sat.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "b1050623e2817ba88af8b75c816feaf2b74ebf26dc828a1c13d80ca1965b8dfb"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/sev.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "52b3bfaced62f782196d41ce459c1d1a618446c8e8db05c9525f7d3a510c5262"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/simd.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "6809b2c29c552fcf62e24d7ef8884a2e9655f76884463d6202ad00f3888b41f1"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/sp.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "66467b94d311e17216d432929201fc57a157e65229c777c9c802ca0832724faa"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/sp_ns.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "176ee48a73826163e426518380c861d933ff5419f51b00ce98880841883b8730"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/stl.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "5c36f2b7a6b32d30453b4819b6f1fd6e13efd685936af0f707f53d69a0cc9f67"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/stlex.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "779fc50814d3435351f28ab9fd08b1556f2f9b80adfba315cd258125acaf37c6"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/strex.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "c443d6d7c3da35023849b1bcd9cbccc4eef54f9379b9a3849b9405a14e5382d8"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/strt.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "4c9bbb6436e5110e7bf9dbaf500db234e3f6741ea58bf7e21e8bf1b8a72fa229"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/systick.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "238d46528dfa43efb7c6c1a339dc7d2e89222e761fda90556e5ec4d659e9c43a"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/wfi.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "c875880e89afff23b944c7232bd5d653f1355526b105d0dd8252a9d363f844ec"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Test/src/xpsr.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "e2f10b79b0d8adcb052490d3bdbde846c77685d8f333399821896b9de891e27c"
+      },
+      "file": "arch/cmsis/CMSIS/Driver/VIO/Include/cmsis_vio.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "4c1ac019078f56364c2e07d7af51c2ca0cb838e3c8db1e218b1553a447dea00e"
+      },
+      "file": "arch/cmsis/CMSIS/Driver/VIO/Source/vio.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "5ef54e3ae5e907468fdc28de6954a35f115ed6c8a051414e1482b228da9da917"
+      },
+      "file": "arch/cmsis/CMSIS/Driver/VIO/Source/vio_memory.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "1de6c156ad9af4a641ceb5e5ea5c4e057ed273fdd86d3ca4f97ce181c46f26ea"
+      },
+      "file": "arch/cmsis/CMSIS/Driver/vStream/Include/cmsis_vstream.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "3deb92e1d2f05c517285af6505c739c415e54d990cc27664735996275077b7a5"
+      },
+      "file": "arch/cmsis/CMSIS/Driver/vStream/Template/vstream.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "7b167ac79d705966267f7b28fb8e2e9ecbb0d0e9e71ceb2bf66d42639fc1da82"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Template/Device_A/Config/Device_ac6.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "99ec7bd4258664edcceb0ee40787337a76dc43f5372335a169dbf63d09b741e8"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Template/Device_A/Config/mem_Device.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "bfc22af2e72d3ec39e1eef09a43441921f131af4c168bcd7beb00c83a99692ee"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Template/Device_A/Include/Device.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "d56eea039c7646e0c5f0c3f00e0915eb233b591f830f0c630b39f5fe2522fcaa"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Template/Device_A/Include/system_Device.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "bc25391ea2945d5298559e38774c6903dad454bea4b409ed9ec5c2282c5d24ca"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Template/Device_A/Source/mmu_Device.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "bcd3b9bdb661383040a663de816324db6bc96a98090cae20a01f041b1e88d3f8"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Template/Device_A/Source/startup_Device.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "b197d5b75b114b0bba661b7b78f703ce7871b5787620f819f72707d086ef8bd8"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Template/Device_A/Source/system_Device.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "cc36ba0fc6c07e005ed75e53b42ef5e43ae41fea4f7b456571c633638ffc1dc2"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Template/Device_M/Config/Device_ac6.sct"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "e63806cba27cd0892c0c4ca8d31c18c28f9f91cf475fb4bde7fbc50961f64aba"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Template/Device_M/Config/Device_gcc.ld"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "4fcd6147a742e8b4b6a3adb42a122894c50425a81b6bd788fe9a4ca15b8742a0"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Template/Device_M/Config/partition_Device.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "02c957ba628a5d198fb2bbeb30f94c1e0c783380e667cb0505a6aa0293b1038a"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Template/Device_M/Include/Device.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "e0806ff2b194371e07f410ae22e3d883eaffc47b2379f74a4669baeadf0462ad"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Template/Device_M/Include/system_Device.h"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "b574b4ce3ec8b0edd8b06e04483fd01239700ecaf43b30e9ae7066552c59b5c6"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Template/Device_M/Source/startup_Device.c"
+    },
+    {
+      "fileGroup": "pack",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "b6eed7aee71db18d6782e9f88cb95337147bcdca9fa33df75d321d2ca4f05049"
+      },
+      "file": "arch/cmsis/CMSIS/Core/Template/Device_M/Source/system_Device.c"
+    }
+  ]
+}
